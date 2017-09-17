@@ -1,7 +1,7 @@
 # General
 ![General](https://github.com/axadn/SoundShroud/blob/master/proposal/images/wireframe_general.jpg)
 # Session
-[Session](https://github.com/axadn/SoundShroud/blob/master/proposal/images/wireframe%20session.jpg)
+![Session](https://github.com/axadn/SoundShroud/blob/master/proposal/images/wireframe%20session.jpg)
 # Song Show
 ![Song Show](https://github.com/axadn/SoundShroud/blob/master/proposal/images/wireframe%20song_show.jpg)
 # User Show
