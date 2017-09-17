@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/axadn/SoundShroud/master/proposal/images/wireframe%20genera)
+![](https://raw.githubusercontent.com/axadn/SoundShroud/master/proposal/images/wireframe%20general.svg)
