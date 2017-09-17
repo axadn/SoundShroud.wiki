@@ -3,5 +3,6 @@ Functional Component Hierarchy
 * Root
   * App
     * NavBar
-    * MainPage
-    * Footer
+    * Upload Progress
+    * Main Content
+    * Song Progress
