@@ -5,7 +5,7 @@ Sound Shroud, a Sound Cloud clone, is a music sharing website which allows users
 3. ### Hosting on Heroku
 
 4. ### Song CRUD
-	* Users can create, view (index and show), songs
+	* Users can create, view (index and show), and delete songs
 	* Adequate styling
 	* Smooth, bug-free navigation
 	* Adequate and appropriate seeds to demonstrate the feature
