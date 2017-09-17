@@ -3,8 +3,8 @@
 3. Hosting on Heroku
 
 4. Song CRUD
-	Users can create, view (index and show), songs
-	Adequate styling
+	* Users can create, view (index and show), songs
+	* Adequate styling
 	Smooth, bug-free navigation
 	Adequate and appropriate seeds to demonstrate the feature
 5. Playing songs with progress bar with continuous play
