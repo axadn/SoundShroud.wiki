@@ -15,12 +15,14 @@
     },  
     tracks: {
       12: {
+        id: 12,
         title: "Bad Romance Dubstep remix",
         image_url: "https://soundShroud.com/assets/1ffv4vt.jpg",
         artist_id: 11,
         comment_ids: [1,99]
       },
       13: {
+        id: 13
         title: "Poker Face",
         image_url: "https://soundShroud.com/assets/15rtf9vt.jpg",
         artist_id: 11
