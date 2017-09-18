@@ -17,7 +17,6 @@
 
 ### `charts`
 + `GET /charts` returns an array of tracks(top 50) based on the params
----
 
 ### `search`
 + `GET /search` returns an array of users and tracks based on the search query param
