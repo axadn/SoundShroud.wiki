@@ -47,9 +47,13 @@
   * UploadContainer + Upload
     * Route:/#/upload
     * state: _upload_
+## Search Results
+  * SearchResultsContainer + SearchResults
+    * Route: /#/search_results
+    * state: _tracks_, _users_, _search_results_
 
 ## Charts
   * ChartsContainer + Charts
     * Route: /#/charts
-    * state: _tracks_
+    * state: _tracks_, _charts_results_ids_
     
