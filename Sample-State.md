@@ -32,7 +32,8 @@
         username: "littleMawnster",
         location: "San Francisco",
         image_url : "https://soundShroud.com/assets/fafefefe.jpg",
-        banner_url: "https://soundShroud.com/assets/ash67y.jpg"
+        banner_url: "https://soundShroud.com/assets/ash67y.jpg",
+        track_ids: [12,13]
       }
       23: {
         id: 23,
