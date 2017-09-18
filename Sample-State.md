@@ -64,6 +64,7 @@
     active: true/false,
     progress: 0.5
   },
-  search_results: [2345,1,256,203,37,55,66,7,86,96,410,110,103,14,15]
+  search_results: [{type: user, id: 2345}, {type: "song", id: 1256}],
+  charts_results_ids: [0,1,2,55,98,66,77...]
 }
 ````
