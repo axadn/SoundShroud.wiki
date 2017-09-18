@@ -16,6 +16,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null, indexed              |
+| `tags`               | string    |                                |
 | `description`        | text      |                                |
 | `genre`              | string    |                                |
 | `artist_id`          | integer   | not null, indexed, foreign key |
@@ -35,4 +36,15 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `user_id` references `users`
++ `track_id` references `tracks`
+
+## `tags`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `name`               | string    | not null, indexed              |
+| `track_id`           | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
 + `track_id` references `tracks`
