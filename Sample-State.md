@@ -63,6 +63,7 @@
   upload: {
     active: true/false,
     progress: 0.5
-  }
+  },
+  search_results: [2345,1,256,203,37,55,66,7,86,96,410,110,103,14,15]
 }
 ````
