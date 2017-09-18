@@ -1,0 +1,25 @@
+# Database Schema
+
+## `users`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `display name`    | string    | indexed                   |            
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+  
+## `tracks`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `title`              | string    | not null, indexed              |
+| `description`        | text      |                                |
+| `genre`              | string    |                                |
+| `artist_id`          | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `artist_id` references `users`  
