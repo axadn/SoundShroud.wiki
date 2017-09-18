@@ -23,3 +23,16 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `artist_id` references `users`  
+
+## `comments`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `body`               | text      | not null                       |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `track_id`           | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `user_id` references `users`
++ `track_id` references `tracks`
