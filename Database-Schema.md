@@ -16,7 +16,6 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null, indexed              |
-| `tags`               | string    |                                |
 | `description`        | text      |                                |
 | `genre`              | string    |                                |
 | `artist_id`          | integer   | not null, indexed, foreign key |
