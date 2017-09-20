@@ -13,6 +13,7 @@
 ### `tracks`
 + `GET /api/users/:userId/tracks` - returns all the tracks for a specific user
 + `GET /api/tracks/:id` - returns the information for a specific track
++ `POST /api/tracks/` - creates a track from the params if logged in
 + `DELETE /api/tracks/:id` - deletes the track if it belongs to the current user
 
 ### `charts`
